@@ -1,34 +1,62 @@
 <x-navbar/>
 
-<div class="container my-5">
+<div class="container">
 
   <div class="card mb-3">
-    <div class="card-header text-center bg-success text-white">
+    <div class="card-header text-center bg-success-subtle">
       Profil SMK Negeri 4 Tasikmalaya
     </div>
   </div>
 
-  <div class="card mb-3">
-    <div class="card-header text-center bg-light">Sejarah</div>
+  <div class="card mb-3 mt-2">
+    <div class="card-header text-center bg-success-subtle">Sejarah</div>
     <div class="card-body">
-      Sejalan dengan Program Pemerintah dibidang pendidikan Menengah Kejuruan ...
-    </div>
+    <p>Sejalan dengan Program Pemerintah dibidang pendidikan Menengah Kejuruan pada saat itu yakni pemerataan akses ditambah pula dengan banyaknya keinginan masyarakat yang mengharapkan adanya SMK Negeri di daerah Kecamatan Purbaratu Kota  Tasikmalaya, terutama untuk menampung tamatan dari SLTP yang ingin melanjutkan ke SMK maka beberapa tokoh masyarakat, unsur pejabat pemerintah di Kecamatan Purbaratu Kota Tasikmalaya mengusulkan kepada pemerintah Kota Tasikmalaya dan Pemerintah Provinsi Jawa Barat, agar berdirinya SMK Negeri di Kecamatan Purbaratu Kota Tasikmalaya.</p>
+    <p>Setelah melalui perjuangan yang sangat panjang dari berbagai pihak khususnya Disdik Kota Tasikmalaya dan pihak-pihak terkait lainnya sesuai prosedur dan ketentuan yang berlaku pada waktu itu dengan mengucapkan syukur Alhamdulillah akhirnya pada tahun pelajaran 2010/2011 SMK Negeri 4 Tasikmalaya mulai berdiri, pada awalnya membuka Kompetensi Keahlian Teknik Komputer dan Jaringan dengan pendaftar peserta Didik Baru pada waktu itu berjumlah 44 orang. Pada awalnya tempat belajar menumpang di SMP Negeri 17 Kota Tasikmalaya, dan sekolah induknya adalah SMK Negeri 2 Kota Tasikmalaya, Untuk Tenaga pendidik dan Tenaga Kependidikan masih dibantu sepenuhnya oleh kedua sekolah tersebut.</p>
+  </div>
   </div>
 
-  <div class="card mb-3">
-    <div class="card-header text-center bg-success text-white">Identitas Sekolah</div>
-    <div class="card-body">
-      a. Nama Sekolah : SMK Negeri 4 Kota Tasikmalaya<br />
-      b. NPSN : 20276063<br />
-      c. Nomor Statistik Sekolah : 401327810004<br />
-      d. Alamat : <br />
-      Jl Depok RT 02 RW 05, Sukamenak, Purbaratu, Tasikmalaya
+<div class="row mt-4">
+  <div class="col">
+    <div class="card mt-2">
+      <div class="card-header text-center bg-success-subtle">Identitas Sekolah</div>
+      <div class="card-body">
+        <table class="table table-borderless mb-0">
+          <tbody>
+            <tr>
+              <td>Nama Sekolah</td>
+              <td>:</td>
+              <td>SMK Negeri 4 Kota Tasikmalaya</td>
+            </tr>
+            <tr>
+              <td>NPSN</td>
+              <td>:</td>
+              <td>20276063</td>
+            </tr>
+            <tr>
+              <td>Alamat</td>
+              <td>:</td>
+              <td>Jl Depok RT 02 RW 05, Kelurahan Sukamenak, Kecamatan Purbaratu, Kota Tasikmalaya, Provinsi Jawabarat</td>
+            </tr>
+            <tr>
+              <td>Telp/faks</td>
+              <td>:</td>
+              <td>(0265) 7528981</td>
+            </tr>
+            <tr>
+              <td>Email</td>
+              <td>:</td>
+              <td>info@smkn4-tsm.sch.id</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </div>
+</div>
 
-  <div class="card mb-3">
-    <div class="card-header text-center bg-success text-white">JURUSAN/PROGRAM KEAHLIAN</div>
-  </div>
+
+  
 
  <section id="konsentrasi-keahlian" class="py-5 ">
         <div class="container">
@@ -98,14 +126,14 @@
       </section>
 
   <div class="card mb-4">
-    <div class="card-header text-center bg-success text-white">VISI</div>
+    <div class="card-header text-center bg-success-subtle">VISI</div>
     <div class="card-body text-center">
       <q>TERWUJUDNYA LULUSAN YANG CERDAS, AKTIF, KOMPETITIF, DAN ADAKTIF, BERLANDASKAN IMAN DAN TAKWA</q>
     </div>
   </div>
 
   <div class="card mb-5">
-    <div class="card-header text-center bg-success text-white">MISI</div>
+    <div class="card-header text-center bg-success-subtle">MISI</div>
     <div class="card-body">
       1. Menyiapkan SDM yang cerdas dan kompeten baik hardskill maupun softskill. <br>
       2. Meningkatkan kreativitas seluruh warga sekolah. <br>
@@ -120,7 +148,7 @@
   </div>
 
   <div class="card mb-5">
-    <div class="card-header text-center bg-success text-white">STRUKTUR ORGANISASI</div>
+    <div class="card-header text-center bg-success-subtle">STRUKTUR ORGANISASI</div>
     <div class="card-body text-center">
       <img src="https://www.smkn4-tsm.sch.id/images/organisasi2025.jpg" alt="Struktur Organisasi" class="img-fluid" />
     </div>
