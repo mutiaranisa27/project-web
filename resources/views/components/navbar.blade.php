@@ -8,7 +8,7 @@
   </head>
   <body>
 <div class="container-fluid">
-      <nav class="navbar navbar-expand-lg bg-success-subtle my-4 rounded">
+      <nav class="navbar navbar-expand-lg bg-success-subtle mt-2 rounded">
         <a class="navbar-brand" href="#">
           <img
             src="https://lh6.googleusercontent.com/proxy/J0uUgN9rljxwFf9UmlAP1z5COJfb0t5Y5DMSdr5AhvayemVcRVMF8PAbUOEM-4nwGnCZsNm6Vy4X2ppOnx0SKyU"
@@ -45,9 +45,9 @@
               <a class="nav-link {{ request()->is('galeri') ? "active" : false}}" href="/galeri">Galeri</a>
             </li>
 
-            <li class="nav-item">
+            {{-- <li class="nav-item">
               <a class="nav-link {{ request()->is('kontak') ? "active" : false}}" href="/kontak">Kontak</a>
-            </li>
+            </li> --}}
           </ul>
         </div>
       </nav>

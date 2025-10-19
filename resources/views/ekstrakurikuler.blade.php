@@ -1,4 +1,14 @@
 <x-navbar />
+<style>
+  .card{
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+  }
+  .card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2)
+  }
+</style>
 
 <div class="container my-5">
   <div class="row gap-3 justify-content-center">

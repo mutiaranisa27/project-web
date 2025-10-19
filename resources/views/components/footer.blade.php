@@ -8,7 +8,7 @@
 
 <footer class="">
     <div class="">
-        <div class="row mt-5 bg-success-subtle mx-4">
+        <div class="row mt-5 bg-success-subtle mx-2">
             <div class="col-4">
                 <h4>Hubungi kami</h4>
                 <h6 fw-bold>SMKN 4 Tasimalaya</h6>

@@ -1,5 +1,11 @@
 <x-navbar />
 
+<style>
+  .text-justify {
+    text-align: justify;
+  }
+</style>
+
 <!-- AWAL CONTAINER UTAMA -->
 <div class="container my-5">
 
@@ -7,14 +13,16 @@
   <div class="row mb-5 align-items-center">
    
        <div class="col-6">
-         <img src="https://web-sekolah-tawny.vercel.app/_nuxt/kepsek.CbMn245o.png" class="rounded" alt="rounded imgae" srcset=""> 
+         
+          <img src="https://web-sekolah-tawny.vercel.app/_nuxt/kepsek.CbMn245o.png" class="img-top" srcset=""  height="350" >
+         
         </div>
         <div class="col-6">
         <div class="card">
-          <div class="card-header text-center bg-success-subtle">
+          <div class="card-header text-center bg-success-subtle border border-success shadow">
             <p>Sambutan Bapa Kepala Sekolah</p>
           </div>
-          <div class="card-body">
+          <div class="card-body border border-success shadow rounded text-justify">
             <h4>Kurniawan, S.Pd., M.Pd</h4>
             <p>Assalamualaikum Warahmatullahi Wabarakatuh Selamat datang di website SMKN 4 Tasikmalaya. Segala puji dan syukur kita panjatkan kehadirat Allah SWT, semoga kita semua ada dalam lindungan-Nya. Dan atas perkenan-Nya pula kami dapat menghadirkan website SMK Negeri 4 Tasikmalaya ini. Kami berharap dengan adanya website di SMK Negeri 4 Tasikmalaya ini para pengunjung dapat mengenal lebih jauh tentang sekolah kami sehingga dapat mempererat tali silaturrahmi antara sekolah dengan masyarakat demi kemajuan kita bersama.</p>
           </div>
@@ -95,38 +103,40 @@
             </div>
         </div>
     </div>
+    <div class="col mt-2">
     <a href="galeri" class="btn btn-outline-success">selengkapnya</a>
+    </div>
 </div>
 
   <!-- Data Statistik -->
   <div class="row mb-5 mt-5">
-    <div class="col-12">
+    <div class="col-12 ">
       <h2>Data Statistik</h2>
     </div>
 
     <div class="col-md-3">
-      <div class="card text-center p-3">
+      <div class="card text-center p-3 border border-success shadow">
         <div class="card-body">Siswa</div>
         <h2>1500</h2>
       </div>
     </div>
 
     <div class="col-md-3">
-      <div class="card text-center p-3">
+      <div class="card text-center p-3  border border-success shadow">
         <div class="card-body">Guru</div>
         <h2>100</h2>
       </div>
     </div>
 
     <div class="col-md-3">
-      <div class="card text-center p-3">
+      <div class="card text-center p-3  border border-success shadow">
         <div class="card-body">Rombel</div>
         <h2>45</h2>
       </div>
     </div>
 
     <div class="col-md-3">
-      <div class="card text-center p-3">
+      <div class="card text-center p-3 border border-success shadow">
         <div class="card-body">Program Keahlian</div>
         <h2>5</h2>
       </div>

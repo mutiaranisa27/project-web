@@ -2,13 +2,13 @@
 
 <div class="container">
 
-  <div class="card mb-3">
+  {{-- <div class="card mt-2 mb-3">
     <div class="card-header text-center bg-success-subtle">
       Profil SMK Negeri 4 Tasikmalaya
     </div>
-  </div>
+  </div> --}}
 
-  <div class="card mb-3 mt-2">
+  <div class="card mb-3 mt-3">
     <div class="card-header text-center bg-success-subtle">Sejarah</div>
     <div class="card-body">
     <p>Sejalan dengan Program Pemerintah dibidang pendidikan Menengah Kejuruan pada saat itu yakni pemerataan akses ditambah pula dengan banyaknya keinginan masyarakat yang mengharapkan adanya SMK Negeri di daerah Kecamatan Purbaratu Kota  Tasikmalaya, terutama untuk menampung tamatan dari SLTP yang ingin melanjutkan ke SMK maka beberapa tokoh masyarakat, unsur pejabat pemerintah di Kecamatan Purbaratu Kota Tasikmalaya mengusulkan kepada pemerintah Kota Tasikmalaya dan Pemerintah Provinsi Jawa Barat, agar berdirinya SMK Negeri di Kecamatan Purbaratu Kota Tasikmalaya.</p>
@@ -61,10 +61,13 @@
  <section id="konsentrasi-keahlian" class="py-5 ">
         <div class="container">
           <div class="text-center mb-5">
+            <div class="card body bg-success-subtle">
             <h2 class="fw-bold">Konsentrasi Keahlian</h2>
             <p class="text-muted">Program Keahlian yang tersedia di SMKN 4 Tasikmalaya</p>
+            </div>
           </div>
 
+          <div class="card">
           <div class="row g-4">
             <!-- PPLG -->
             <div class="col-md-4">
@@ -98,6 +101,7 @@
                 </div>
               </div>
             </div>
+          </div>
             <div class="row justify-content-center my-4">
             <!-- TJKT -->
             <div class="col-md-4">
@@ -122,6 +126,7 @@
             </div>
             </div>
           </div>
+        </div>
         </div>
       </section>
 

@@ -1,4 +1,4 @@
-<x-navbar/>
+{{-- <x-navbar/>
 
 <div class="container my-5">
   <div class="row">
@@ -29,4 +29,4 @@
   </form>
 </div>
 
-<x-footer/>
+<x-footer/> --}}
